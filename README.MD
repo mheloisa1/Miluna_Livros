@@ -1,6 +1,6 @@
 # 🌙 miluna books
 
-Um site simples e fofo para acompanhar leituras, registrar opiniões e organizar a estante, em tons de roxo e lilás.
+Um site simples e fofo para acompanhar leituras, registrar opiniões e organizar a estante.
 
 ## ✨ Funcionalidades
 
@@ -42,8 +42,6 @@ Um site simples e fofo para acompanhar leituras, registrar opiniões e organizar
 - Os dados ficam no `localStorage`, ou seja, apenas no navegador usado. Limpar os dados de navegação apaga os livros.
 - A meta conta os livros concluídos cuja data em **Terminei em** é do ano escolhido. Se a data ficar vazia, o site usa o dia em que o livro foi salvo.
 - Para agrupar uma saga, use o mesmo nome no campo **Saga ou série** em todos os volumes.
-
-## 👩‍💻 Autora
 
 Maria Heloisa Vieira, desenvolvedora front-end
 
